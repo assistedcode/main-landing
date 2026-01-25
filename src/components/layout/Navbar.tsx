@@ -42,8 +42,8 @@ export function Navbar() {
 
           {/* CTA */}
           <div className="hidden lg:block">
-            <Button variant="brand" size="default">
-              Solicitar Acceso
+            <Button variant="brand" size="default" asChild>
+              <a href="mailto:edisson@innovadev.com.co">Solicitar Acceso</a>
             </Button>
           </div>
 
@@ -78,8 +78,8 @@ export function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <Button variant="brand" size="default" className="mt-2">
-                Solicitar Acceso
+              <Button variant="brand" size="default" className="mt-2" asChild>
+                <a href="mailto:edisson@innovadev.com.co">Solicitar Acceso</a>
               </Button>
             </div>
           </motion.div>

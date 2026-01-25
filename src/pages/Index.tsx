@@ -9,6 +9,7 @@ import { PricingSection } from "@/components/sections/PricingSection";
 import { TeamSection } from "@/components/sections/TeamSection";
 import { BetaSection } from "@/components/sections/BetaSection";
 import { CTASection } from "@/components/sections/CTASection";
+import { ProductShowcase } from "@/components/sections/ProductShowcase";
 
 const Index = () => {
   return (
@@ -19,6 +20,7 @@ const Index = () => {
         <ProblemSection />
         <HowItWorksSection />
         <FeaturesSection />
+        <ProductShowcase />
         <IntegrationsSection />
         <PricingSection />
         <TeamSection />

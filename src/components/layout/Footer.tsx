@@ -40,10 +40,10 @@ export function Footer() {
               <span className="text-xs text-white/60">by innovadev</span>
             </a>
             <p className="text-white/70 max-w-xs leading-relaxed">
-              Desarrollo ágil potenciado por inteligencia artificial. 
+              Desarrollo ágil potenciado por inteligencia artificial.
               Construyendo el futuro del software desde Bogotá para el mundo.
             </p>
-            
+
             {/* Social Links */}
             <div className="flex items-center gap-4 mt-6">
               {socialLinks.map((social, index) => (
@@ -117,7 +117,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-white/60">
-            © 2025 Innovadev S.A.S. Todos los derechos reservados.
+            © 2026 Innovadev S.A.S. Todos los derechos reservados.
           </p>
           <p className="text-sm text-white/60">
             Bogotá, Colombia 🇨🇴

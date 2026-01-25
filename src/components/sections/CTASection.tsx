@@ -22,7 +22,7 @@ export function CTASection() {
       {/* Background */}
       <div className="absolute inset-0 gradient-brand opacity-5" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-primary/10 blur-3xl" />
-      
+
       <div className="container mx-auto px-4 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -40,7 +40,7 @@ export function CTASection() {
             <span className="gradient-text">tu desarrollo?</span>
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            Únete a las empresas que ya están construyendo el futuro con Nova. 
+            Únete a las empresas que ya están construyendo el futuro con Nova.
             Sin compromiso, sin tarjeta de crédito.
           </p>
 
@@ -83,9 +83,11 @@ export function CTASection() {
                 <option value="50+">50+</option>
               </select>
             </div>
-            <Button variant="brand" size="xl" className="w-full">
-              Solicitar acceso anticipado
-              <ArrowRight className="ml-2" />
+            <Button variant="brand" size="xl" className="w-full" asChild>
+              <a href="mailto:edisson@innovadev.com.co">
+                Solicitar acceso anticipado
+                <ArrowRight className="ml-2" />
+              </a>
             </Button>
             <p className="mt-4 text-sm text-muted-foreground">
               Responderemos en menos de 24 horas hábiles.

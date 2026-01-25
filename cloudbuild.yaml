@@ -1,0 +1,83 @@
+# ============================================================================
+# Cloud Build Configuration - Landing Page (React/Vite)
+# ============================================================================
+
+steps:
+  # Paso 1: Construir la imagen Docker
+  - name: 'gcr.io/cloud-builders/docker'
+    args: [
+      'build',
+      '-t', '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:$BUILD_ID',
+      '-t', '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:latest',
+      '.'
+    ]
+    id: 'build-image'
+
+  # Paso 2: Subir la imagen al Artifact Registry (TAG: $BUILD_ID)
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:$BUILD_ID']
+    id: 'push-image'
+    waitFor: ['build-image']
+
+  # Paso 3: Subir también la imagen con tag latest
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:latest']
+    id: 'push-latest'
+    waitFor: ['build-image']
+
+  # Paso 4: Desplegar en Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: 'gcloud'
+    args: [
+      'run', 'deploy', '${_SERVICE_NAME}',
+      '--image', '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:$BUILD_ID',
+      '--region', '${_REGION}',
+      '--platform', 'managed',
+      '--allow-unauthenticated',
+      '--port', '${_SERVICE_PORT}',
+      '--memory', '${_MEMORY}',
+      '--cpu', '${_CPU}',
+      '--min-instances', '${_MIN_INSTANCES}',
+      '--max-instances', '${_MAX_INSTANCES}',
+      '--concurrency', '${_CONCURRENCY}',
+      '--timeout', '${_TIMEOUT}',
+      '--labels', 'managed-by=gcp-cloud-build-deploy-cloud-run,commit-sha=$COMMIT_SHA,gcb-build-id=$BUILD_ID'
+    ]
+    id: 'deploy-cloud-run'
+    waitFor: ['push-image']
+
+# ============================================================================
+# Variables de sustitución - CONFIGURACIÓN DEL SERVICIO
+# ============================================================================
+substitutions:
+  # Configuración del servicio
+  _SERVICE_NAME: 'startup-product'
+  _SERVICE_PORT: '8080'
+  
+  # Configuración de Artifact Registry
+  # Formato: REGION-docker.pkg.dev (ej: us-east1-docker.pkg.dev)
+  _AR_HOSTNAME: '${_REGION}-docker.pkg.dev'
+  # Nombre del repositorio en Artifact Registry (debe existir antes del build)
+  _REPOSITORY_NAME: 'startup-product'
+  
+  # Configuración de Cloud Run
+  _REGION: 'us-east1'
+  _MEMORY: '256Mi'      # Suficiente para nginx sirviendo archivos estáticos
+  _CPU: '1'
+  _MIN_INSTANCES: '0'   # Escala a cero cuando no hay tráfico (ahorro de costos)
+  _MAX_INSTANCES: '10'  # Ajusta según el tráfico esperado
+  _CONCURRENCY: '80'    # Nginx puede manejar muchas conexiones simultáneas
+  _TIMEOUT: '300'       # 5 minutos (suficiente para un sitio estático)
+
+# Configuración del build
+options:
+  logging: CLOUD_LOGGING_ONLY
+  substitutionOption: ALLOW_LOOSE
+
+# Timeout del build completo
+timeout: '1200s'
+
+# Imágenes a mantener en el registry
+images:
+  - '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:$BUILD_ID'
+  - '${_AR_HOSTNAME}/${PROJECT_ID}/${_REPOSITORY_NAME}/${_SERVICE_NAME}:latest'
