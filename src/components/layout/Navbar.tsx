@@ -23,8 +23,7 @@ export function Navbar() {
         <nav className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2">
-            <span className="text-2xl font-bold gradient-text">nova</span>
-            <span className="text-xs text-muted-foreground hidden sm:inline">by innovadev</span>
+            <span className="text-2xl font-bold gradient-text">devcodebot</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -43,7 +42,7 @@ export function Navbar() {
           {/* CTA */}
           <div className="hidden lg:block">
             <Button variant="brand" size="default" asChild>
-              <a href="mailto:edisson@innovadev.com.co">Solicitar Acceso</a>
+              <a href="mailto:contact@devcodebot.com">Solicitar Acceso</a>
             </Button>
           </div>
 
@@ -79,7 +78,7 @@ export function Navbar() {
                 </a>
               ))}
               <Button variant="brand" size="default" className="mt-2" asChild>
-                <a href="mailto:edisson@innovadev.com.co">Solicitar Acceso</a>
+                <a href="mailto:contact@devcodebot.com">Solicitar Acceso</a>
               </Button>
             </div>
           </motion.div>

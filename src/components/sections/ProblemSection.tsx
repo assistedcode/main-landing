@@ -87,7 +87,7 @@ export function ProblemSection() {
           <div className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl bg-primary/10 border border-primary/20">
             <Sparkles className="w-6 h-6 text-primary" />
             <p className="text-lg sm:text-xl font-medium text-foreground">
-              Nova resuelve esto con agentes IA que trabajan como tu equipo extendido
+              DevCodeBot resuelve esto con agentes IA que trabajan como tu equipo extendido
             </p>
           </div>
         </motion.div>

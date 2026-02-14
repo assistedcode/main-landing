@@ -7,17 +7,17 @@ const steps = [
   {
     icon: Link2,
     title: "Conecta",
-    description: "Integra Nova con tu stack actual en minutos. Soportamos GitHub, GitLab, Jira, Confluence, y más. Sin migración, sin fricción.",
+    description: "Integra DevCodeBot con tu stack actual en minutos. Soportamos GitHub, GitLab, Jira, Confluence, y más. Sin migración, sin fricción.",
   },
   {
     icon: Settings,
     title: "Configura",
-    description: "Define tus estándares de código, arquitectura preferida, y reglas de negocio. Nova aprende cómo trabaja tu equipo.",
+    description: "Define tus estándares de código, arquitectura preferida, y reglas de negocio. DevCodeBot aprende cómo trabaja tu equipo.",
   },
   {
     icon: UserPlus,
     title: "Asigna",
-    description: "Los agentes de Nova toman tareas directamente de tu backlog. Como un desarrollador más en tu daily, pero disponible 24/7.",
+    description: "Los agentes de DevCodeBot toman tareas directamente de tu backlog. Como un desarrollador más en tu daily, pero disponible 24/7.",
   },
   {
     icon: CheckCircle,
@@ -64,19 +64,16 @@ export function HowItWorksSection() {
                 initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
                 animate={isInView ? { opacity: 1, x: 0 } : {}}
                 transition={{ duration: 0.5, delay: 0.1 * (index + 1) }}
-                className={`relative lg:grid lg:grid-cols-2 lg:gap-8 items-center ${
-                  index % 2 === 0 ? "" : "lg:flex-row-reverse"
-                }`}
+                className={`relative lg:grid lg:grid-cols-2 lg:gap-8 items-center ${index % 2 === 0 ? "" : "lg:flex-row-reverse"
+                  }`}
               >
                 <div
-                  className={`${
-                    index % 2 === 0 ? "lg:text-right lg:pr-16" : "lg:order-2 lg:pl-16"
-                  }`}
+                  className={`${index % 2 === 0 ? "lg:text-right lg:pr-16" : "lg:order-2 lg:pl-16"
+                    }`}
                 >
                   <div
-                    className={`inline-flex items-center gap-4 ${
-                      index % 2 === 0 ? "lg:flex-row-reverse" : ""
-                    }`}
+                    className={`inline-flex items-center gap-4 ${index % 2 === 0 ? "lg:flex-row-reverse" : ""
+                      }`}
                   >
                     <div className="w-14 h-14 rounded-xl gradient-brand flex items-center justify-center shadow-brand">
                       <step.icon className="w-7 h-7 text-white" />

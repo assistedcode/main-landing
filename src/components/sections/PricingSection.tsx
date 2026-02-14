@@ -87,8 +87,8 @@ export function PricingSection() {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.1 * (index + 1) }}
               className={`relative p-8 rounded-2xl border transition-all duration-300 ${plan.highlighted
-                  ? "bg-card border-primary shadow-brand scale-105"
-                  : "bg-card border-border/50 shadow-card hover:shadow-card-hover"
+                ? "bg-card border-primary shadow-brand scale-105"
+                : "bg-card border-border/50 shadow-card hover:shadow-card-hover"
                 }`}
             >
               {plan.highlighted && (
@@ -131,7 +131,7 @@ export function PricingSection() {
                 className="w-full"
                 asChild
               >
-                <a href="mailto:edisson@innovadev.com.co">{plan.cta}</a>
+                <a href="mailto:contact@devcodebot.com">{plan.cta}</a>
               </Button>
             </motion.div>
           ))}

@@ -36,8 +36,7 @@ export function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <a href="#" className="flex items-center gap-2 mb-4">
-              <span className="text-2xl font-bold text-white">nova</span>
-              <span className="text-xs text-white/60">by innovadev</span>
+              <span className="text-2xl font-bold text-white">devcodebot</span>
             </a>
             <p className="text-white/70 max-w-xs leading-relaxed">
               Desarrollo ágil potenciado por inteligencia artificial.
@@ -117,7 +116,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-white/60">
-            © 2026 Innovadev S.A.S. Todos los derechos reservados.
+            © 2026 DevCodeBot. Todos los derechos reservados.
           </p>
           <p className="text-sm text-white/60">
             Bogotá, Colombia 🇨🇴
