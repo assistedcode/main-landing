@@ -49,7 +49,7 @@ export function BetaSection() {
               <span className="gradient-text">desarrollo activo</span>
             </h2>
             <p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto">
-              DevCodeBot está actualmente en beta privada, trabajando de cerca con empresas
+              AssistedCode está actualmente en beta privada, trabajando de cerca con empresas
               seleccionadas para perfeccionar nuestra plataforma.
             </p>
           </div>
@@ -65,18 +65,18 @@ export function BetaSection() {
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ duration: 0.5, delay: 0.1 * (index + 1) }}
                   className={`flex items-center gap-3 p-4 rounded-xl border transition-all duration-300 ${item.status === "done"
-                      ? "bg-green-500/10 border-green-500/30"
-                      : item.status === "progress"
-                        ? "bg-yellow-500/10 border-yellow-500/30"
-                        : "bg-card border-border/50"
+                    ? "bg-green-500/10 border-green-500/30"
+                    : item.status === "progress"
+                      ? "bg-yellow-500/10 border-yellow-500/30"
+                      : "bg-card border-border/50"
                     }`}
                 >
                   <StatusIcon
                     className={`w-5 h-5 flex-shrink-0 ${item.status === "done"
-                        ? "text-green-500"
-                        : item.status === "progress"
-                          ? "text-yellow-500 animate-spin"
-                          : "text-muted-foreground"
+                      ? "text-green-500"
+                      : item.status === "progress"
+                        ? "text-yellow-500 animate-spin"
+                        : "text-muted-foreground"
                       }`}
                   />
                   <div className="flex-1">

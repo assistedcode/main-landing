@@ -7,17 +7,17 @@ const steps = [
   {
     icon: Link2,
     title: "Conecta",
-    description: "Integra DevCodeBot con tu stack actual en minutos. Soportamos GitHub, GitLab, Jira, Confluence, y más. Sin migración, sin fricción.",
+    description: "Integra AssistedCode con tu stack actual en minutos. Soportamos GitHub, GitLab, Jira, Confluence, y más. Sin migración, sin fricción.",
   },
   {
     icon: Settings,
     title: "Configura",
-    description: "Define tus estándares de código, arquitectura preferida, y reglas de negocio. DevCodeBot aprende cómo trabaja tu equipo.",
+    description: "Define tus estándares de código, arquitectura preferida, y reglas de negocio. AssistedCode aprende cómo trabaja tu equipo.",
   },
   {
     icon: UserPlus,
     title: "Asigna",
-    description: "Los agentes de DevCodeBot toman tareas directamente de tu backlog. Como un desarrollador más en tu daily, pero disponible 24/7.",
+    description: "Los agentes de AssistedCode toman tareas directamente de tu backlog. Como un desarrollador más en tu daily, pero disponible 24/7.",
   },
   {
     icon: CheckCircle,

@@ -1,6 +1,6 @@
-# DevCodeBot
+# AssistedCode
 
-Tu equipo de desarrollo potenciado por IA. DevCodeBot conecta tus proyectos de GitHub y Atlassian con agentes inteligentes que desarrollan, prueban y despliegan features.
+Tu equipo de desarrollo potenciado por IA. AssistedCode conecta tus proyectos de GitHub y Atlassian con agentes inteligentes que desarrollan, prueban y despliegan features.
 
 ## Tecnologías
 

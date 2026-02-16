@@ -40,7 +40,7 @@ export function CTASection() {
             <span className="gradient-text">tu desarrollo?</span>
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            Únete a las empresas que ya están construyendo el futuro con DevCodeBot.
+            Únete a las empresas que ya están construyendo el futuro con AssistedCode.
             Sin compromiso, sin tarjeta de crédito.
           </p>
 
@@ -84,7 +84,7 @@ export function CTASection() {
               </select>
             </div>
             <Button variant="brand" size="xl" className="w-full" asChild>
-              <a href="mailto:contact@devcodebot.com">
+              <a href="mailto:contact@assistedcode.com">
                 Solicitar acceso anticipado
                 <ArrowRight className="ml-2" />
               </a>

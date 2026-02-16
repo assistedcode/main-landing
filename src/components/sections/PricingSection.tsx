@@ -131,7 +131,7 @@ export function PricingSection() {
                 className="w-full"
                 asChild
               >
-                <a href="mailto:contact@devcodebot.com">{plan.cta}</a>
+                <a href="mailto:contact@assistedcode.com">{plan.cta}</a>
               </Button>
             </motion.div>
           ))}

@@ -46,7 +46,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto"
           >
-            DevCodeBot conecta tus proyectos de GitHub y Atlassian con agentes inteligentes
+            AssistedCode conecta tus proyectos de GitHub y Atlassian con agentes inteligentes
             que desarrollan, prueban y despliegan features. Calidad enterprise al 70% menos del costo.
           </motion.p>
 
@@ -58,13 +58,13 @@ export function HeroSection() {
             className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4"
           >
             <Button variant="hero" size="xl" asChild>
-              <a href="mailto:contact@devcodebot.com">
+              <a href="mailto:contact@assistedcode.com">
                 Comienza tu prueba gratuita
                 <ArrowRight className="ml-1" />
               </a>
             </Button>
             <Button variant="hero-outline" size="xl" asChild>
-              <a href="mailto:contact@devcodebot.com">
+              <a href="mailto:contact@assistedcode.com">
                 <Play className="mr-1" size={18} />
                 Ver demo en vivo
               </a>
